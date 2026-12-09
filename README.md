@@ -112,6 +112,57 @@ data-transformer-sql/
 │
 └── README.md
 ```
+## Screenshots
+
+The following screenshots show the execution of important SQL queries and their outputs in MySQL Workbench. They provide a visual overview of the tables, inserted records, joins, subqueries, date functions, and other SQL operations performed in this project.
+
+### 1. Database Tables
+
+Displays all three tables created in the database: `customers`, `employees`, and `orders`.
+
+![All Tables](screenshots/all_tables.png)
+
+### 2. Table Data
+
+Shows the records inserted into the database tables, including customer details, employee information, and order records.
+
+![Table Data](screenshots/table_data.png)
+
+### 3. Inner Join
+
+Demonstrates the INNER JOIN operation to retrieve matching records from the customers and orders tables using `customer_id`.
+
+![Inner Join](screenshots/inner_join.png)
+
+### 4. Left Join
+
+Shows how LEFT JOIN retrieves all records from the customers table along with matching order details.
+
+![Left Join](screenshots/left_join.png)
+
+### 5. Right Join
+
+Demonstrates the RIGHT JOIN operation to retrieve all records from the orders table along with matching customer details.
+
+![Right Join](screenshots/right_join.png)
+
+### 6. Subqueries
+
+Displays subquery operations to identify customers with above-average order amounts and employees earning above the average salary.
+
+![Subqueries](screenshots/subqueries.png)
+
+### 7. Date and String Functions
+
+Demonstrates SQL date and string functions, including extracting year and month, calculating date differences, formatting dates, and manipulating text values.
+
+![Date and String Functions](screenshots/date_string_functions.png)
+
+### 8. Window Functions and CASE
+
+Shows the use of window functions such as running totals and ranking, along with CASE statements to categorise order amounts.
+
+![Window Functions and CASE](screenshots/window_case_functions.png)
 
 ## 📈 Key Learning Outcomes
 
