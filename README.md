@@ -104,11 +104,7 @@ data-transformer-sql/
 │
 ├── data_transformer.sql
 │
-├── screenshots/
-│   ├── 01_customers.png
-│   ├── 02_orders.png
-│   ├── 03_employees.png
-│   └── ...
+├── screenshots
 │
 └── README.md
 ```
